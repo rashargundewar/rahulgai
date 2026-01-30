@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ae7a657a-b91e-41dc-8e7d-194f3f7c26d0",
+    "submittedAt": "2025-12-22T22:32:24.468Z",
+    "name": "Test name ",
+    "street": "123 test lane",
+    "city": "mckinney",
+    "state": "tx",
+    "zip": "75072",
+    "country": "USA",
+    "phone": ""
+  },
+  {
+    "id": "c0cbe0bf-e6c2-4899-93c6-73e9e6d82de3",
+    "submittedAt": "2025-12-23T19:37:29.813Z",
+    "name": "test2",
+    "street": "123 maple dr",
+    "city": "McKinney",
+    "state": "tx",
+    "zip": "75074",
+    "country": "USA",
+    "phone": ""
+  }
+]

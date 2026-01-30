@@ -1,66 +1,86 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import Hero from '@/components/Hero';
+import ProjectCard from '@/components/ProjectCard';
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.js file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main style={{ minHeight: '100vh', paddingBottom: '4rem' }}>
+      <Hero />
+
+      <section className="container" style={{ padding: '0 1rem' }}>
+        <h2 style={{
+          fontSize: '1.5rem',
+          fontWeight: '600',
+          marginBottom: '2rem',
+          color: 'var(--color-text-secondary)',
+          textAlign: 'center',
+          textTransform: 'uppercase',
+          letterSpacing: '2px',
+          fontSize: '0.875rem'
+        }}>
+          Explore AI Experiments
+        </h2>
+
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
+          gap: '2rem',
+          maxWidth: '1200px',
+          margin: '0 auto'
+        }}>
+          <ProjectCard
+            title="Smart Address Book"
+            description="A secure, intelligent contact manager. Collect addresses, manage privacy controls, and search your network."
+            link="/address-book"
+            icon="📖"
+          />
+          <ProjectCard
+            title="Tourist Sight AI"
+            description="Planning a trip? Instantly discover the top-rated tourist attractions in any city using geospatial data."
+            link="/attractions"
+            icon="🌍"
+          />
+          <ProjectCard
+            title="Sports Coordinator"
+            description="Find your team. Real-time availability matching for sports players in your city."
+            link="/sports"
+            icon="🏅"
+          />
+          <ProjectCard
+            title="NFL Win Predictor"
+            description="Who will win? Predict match outcomes using real-time NFL stats and heuristic analysis."
+            link="/nfl-predictor"
+            icon="🏈"
+          />
+          <ProjectCard
+            title="AI Fitness Planner"
+            description="Your personal trainer. Generate custom workout schedules based on your body goals and fitness level."
+            link="/fitness-planner"
+            icon="🏋️‍♂️"
+          />
+          <ProjectCard
+            title="Insurance ECRM"
+            description="Agent View. Manage accounts, track sales opportunities, and handle service cases."
+            link="/ecrm"
+            icon="💼"
+          />
+          <ProjectCard
+            title="Agreissive"
+            description="Smart Farming. AI crop advisor and real-time field weather intelligence."
+            link="/agreissive"
+            icon="🚜"
+          />
+          <ProjectCard
+            title="BillTech (Billing)"
+            description="Enterprise Financials. Invoicing, payment plans, and delinquency tracking."
+            link="/billing"
+            icon="💳"
+          />
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </section>
+
+      <footer style={{ marginTop: 'auto', paddingTop: '6rem', textAlign: 'center', color: '#555', fontSize: '0.8rem' }}>
+        <p>&copy; {new Date().getFullYear()} Rahul's Innovation Lab. All rights reserved.</p>
+      </footer>
+    </main>
   );
 }
